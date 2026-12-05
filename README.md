@@ -20,4 +20,4 @@ TL parasını yabancı paralara göre hesaplamak.
 6. Bitir
 
 ## Kaynakça
-* 9/. Sınıf Programlama Temelleri Ders Kitabı
+* MEB 9. Sınıf Programlama Temelleri Ders Kitabı
